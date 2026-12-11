@@ -29,6 +29,7 @@ Upstream contributions to tools I run in production:
 ### Side projects
 
 - **[KubePulse](https://github.com/Tonkonozhenko/KubePulse)**: a lightweight Kubernetes IDE in Rust ([website](https://tonkonozhenko.github.io/KubePulse/))
+- **[claude-turzx](https://github.com/Tonkonozhenko/claude-turzx)**: a USB desk screen for Claude Code sessions in Rust; it blinks when a session needs you
 
 ### Get in touch
 
